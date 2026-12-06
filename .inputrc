@@ -1,0 +1,2 @@
+# Readline: disable the terminal bell.
+set bell-style none
